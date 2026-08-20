@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">AndroidAppComponents</string>
+    <string name="app_subtitle">Demo of the 3 Android components</string>
+    <string name="card1_title">1. Broadcast Receiver - SMS OTP</string>
+    <string name="otp_waiting">Waiting for OTP...</string>
+    <string name="card1_hint">Test: in the emulator open Extended Controls (…) then Phone, and send the SMS "Your OTP is 482910".</string>
+    <string name="card2_title">2. Service - Study Timer</string>
+    <string name="timer_zero">00:00</string>
+    <string name="timer_stopped">Stopped</string>
+    <string name="btn_start_timer">Start Timer</string>
+    <string name="btn_stop_timer">Stop Timer</string>
+    <string name="card2_hint">Test: press Start, then leave the app. The notification keeps counting because the service runs in the foreground.</string>
+    <string name="card3_title">3. Content Provider - Contacts</string>
+    <string name="contacts_none_loaded">No contacts loaded yet</string>
+    <string name="btn_load_contacts">Load Contacts</string>
+    <string name="card3_hint">Test: press Load Contacts to read the phone\'s contacts through the system contacts provider. Add a few contacts in the Contacts app first, otherwise the list is empty.</string>
+</resources>
